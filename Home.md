@@ -5,5 +5,6 @@ Pipenv modules:
 * flask_cors
 * flask_sqlalchemy
 * mysqlclient
+* pylint
 * pytest
 * sqlalchemy
