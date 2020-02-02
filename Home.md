@@ -7,4 +7,5 @@ Pipenv modules:
 * mysqlclient
 * pylint
 * pytest
+* pytest-cov
 * sqlalchemy
