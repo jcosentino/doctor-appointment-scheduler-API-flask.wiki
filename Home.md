@@ -1,7 +1,9 @@
 Welcome to the doctor-appointment-scheduler-API-flask wiki!
 Pipenv modules:
+* coverage
 * flask
 * flask_cors
-* sqlalchemy
 * flask_sqlalchemy
 * mysqlclient
+* pytest
+* sqlalchemy
